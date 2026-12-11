@@ -66,6 +66,15 @@ The configurations in these episodes fail **on purpose**. Each episode README sh
 
 ---
 
+## 📝 Practice Exams
+
+Two full Terraform Associate (004) practice exams, 57 questions and 60 minutes each, weighted across all eight exam areas. Every answer is explained and links to the episode that teaches it.
+
+- [Practice Exam 1](./practice-exams/practice-exam-1.md)
+- [Practice Exam 2](./practice-exams/practice-exam-2.md)
+
+---
+
 ## 🚀 Quick Start
 
 1. **Clone the repository:**
